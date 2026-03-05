@@ -1,0 +1,117 @@
+*{
+    box-sizing: border-box;
+margin: 0;
+font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+text-align: center;
+color: rgb(11, 0, 0);
+}
+body{
+    margin: 0;
+    background-color: antiquewhite;
+}
+table.tabla_tallas, td, tr{
+    border-radius: 5px;
+    text-align: center;
+    border: 2px solid rgb(124, 111, 95);
+    background-color: antiquewhite;
+    color: rgb(11, 0, 0);
+    margin-left: 900px;
+}
+aside{
+    grid-area: aside;
+    position: sticky;
+    top: 10px;
+    align-self: start;
+}
+header{
+    width: 100%;
+}
+nav.navegador{
+    display: flex;
+    justify-content: space-around;
+    margin-top: 10px;
+    list-style: none;
+    padding-left: 0;
+    width: 100%;
+    background-color: rgb(176, 158, 135);
+    padding: 10px 0;
+}
+ol.menu{
+    display:flex;
+}
+li.lista_nav{
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    text-decoration: none;
+    list-style: none;
+    padding: 10px;
+    background-color: rgb(176, 158, 135);
+    color: aliceblue;
+}
+a{
+    color:aliceblue;
+    padding: 5px;
+    border-radius: 2px;
+    text-decoration: none;
+    background-color: rgb(176, 158, 135);
+    margin-left: 20px;
+    margin-right: 20px;
+}
+h1,h2{
+    color: rgb(134, 72, 20);
+    margin: 10px;
+}
+p.descripcion{
+    padding: 30px;
+    text-align: center;
+    color: aliceblue;
+    border: dotted;
+    border-color: rgb(11, 0, 0);
+    border-radius: 20px;
+    background-color: rgb(176, 158, 135);
+    display: inline-block;
+    margin: 20px;
+    font-size: 25px;
+}
+img{
+    margin-right: 100px;
+    width:400px;
+    height: auto;
+    justify-self: center;
+}
+ol{
+    grid-area: lista;
+    display: block;
+}
+li{
+    display: flex;
+    list-style: decimal;
+    font-size: 19px;
+}
+.zoom{
+    transform: scale(1.5);
+    transition: 0.3s;
+    cursor: zoom-out;
+}
+p.base{
+    margin: 10px;
+    border-style: dotted;
+}
+/*Contacto*/
+form{
+    margin: 30px;
+    padding: 30px;
+}
+input{
+    margin: 20px;
+    
+}
+input:hover, textarea:hover{
+    background-color: rgb(251, 203, 144);
+}
+section #contacto{
+    display: table-cell;
+    margin-top: 90px;
+}
+p#pps{
+    margin: 20px;
+}
